@@ -1,2 +1,0 @@
-Store Page
-Official Website
