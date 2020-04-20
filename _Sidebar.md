@@ -59,13 +59,25 @@
 
 ### Editor Prefs
 
-[Delete All EditorPrefs](delete_all_editor_prefs)
+[Delete All EditorPrefs](delete_all_editorprefs)
 <br>
-[Delete](delete_editor_prefs)
+[Delete](delete_editorprefs)
 <br>
-[Get EditorPrefs (4 variations)](get_editor_prefs)
+[Get EditorPrefs (float)](get_editorprefs_float)
 <br>
-[Set EditorPrefs (4 variations)](set_editor_prefs)
+[Get EditorPrefs (boolean)](get_editorprefs_boolean)
+<br>
+[Get EditorPrefs (integer)](get_editorprefs_integer)
+<br>
+[Get EditorPrefs (string)](get_editorprefs_string)
+<br>
+[Set EditorPrefs (float)](set_editorprefs_float)
+<br>
+[Set EditorPrefs (boolean)](set_editorprefs_boolean)
+<br>
+[Set EditorPrefs (integer)](set_editorprefs_integer)
+<br>
+[Set EditorPrefs (string)](set_editorprefs_string)
 <br>
 
 ### External
