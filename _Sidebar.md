@@ -1,4 +1,4 @@
-## Base Steps
+## Default
 
 ### Asset Store Publisher
 
@@ -163,7 +163,7 @@
 <br>
 
 
-## Third-Party Steps
+## Third-Party
 
 ### Maintainer
 
