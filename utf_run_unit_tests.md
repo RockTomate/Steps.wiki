@@ -9,6 +9,13 @@ This test requires a UPM package [`com.unity.test-framework`](https://docs.unity
 ### General
 #### Test Mode (required)
 
+This is a mask field, meaning that you can select more than 1 option here.
+
+| Test Mode | Description           |
+|-----------|-----------------------|
+| Edit Mode | Editor unit tests     |
+| Play Mode | Standalone unit tests |
+
 #### Categories
 Test categories that will run. Leave empty to run all.
 
