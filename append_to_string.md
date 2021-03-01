@@ -27,4 +27,3 @@ Specifies if this Step was executed with no errors.
 
 #### Output
 Result string.
-
