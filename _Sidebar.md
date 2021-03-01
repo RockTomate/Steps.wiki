@@ -109,6 +109,31 @@
 [Instantiate Prefab](instantiate_prefab)
 <br>
 
+### Git
+[Git - Get Repository](git_get_repository)
+<br>
+[Git - Add Files](git_add_files)
+<br>
+[Git - Apply Tag](git_apply_tag)
+<br>
+[Git - Checkout Branch](git_checkout_branch)
+<br>
+[Git - Commit](git_commit)
+<br>
+[Git - Compare Commits](git_compare_commits)
+<br>
+[Git - Create Branch](git_create_branch)
+<br>
+[Git - Get Branches](git_get_branches)
+<br>
+[Git - Get Branch History](git_get_branch_history)
+<br>
+[Git - Get Work Directory Files](git_get_work_dir_files)
+<br>
+[Git - Init](git_init)
+<br>
+[Git - Remove Files](git_remove_files)
+
 ### I/O
 
 [Copy Directory](copy_directory)
@@ -176,6 +201,10 @@
 
 
 ## Third-Party
+
+### com.unity-test-framework
+[Run Unit Tests](utf_run_unit_tests)
+<br>
 
 ### Maintainer
 
