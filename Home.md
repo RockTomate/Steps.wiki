@@ -1,5 +1,3 @@
-## Welcome to Steps API Reference!
+## Welcome to Step API Reference!
 
-Here, you'll find information about steps, what they do, their properties etc.
-
-You can navigate pages through the sidebar.
+Step documentation has been moved [here](https://rocktomate-docs.onrender.com/references/step-references).
